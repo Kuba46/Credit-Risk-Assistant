@@ -33,6 +33,11 @@ dist/
 # --- Docker / Postgres ---
 pg_data/
 
+# --- Модели ---
+models/*
+!models/.gitkeep
+catboost_info/
+
 # --- Spark ---
 spark-warehouse/
 metastore_db/
